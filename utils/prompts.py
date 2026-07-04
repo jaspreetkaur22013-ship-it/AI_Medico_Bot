@@ -7,7 +7,7 @@ Prompt Templates
 Contains all prompt templates
 used in AI Medico Bot.
 
-Author : Himanshu Rajak
+Author : Jaspreet kaur
 Project : AI Medico Bot
 """
 

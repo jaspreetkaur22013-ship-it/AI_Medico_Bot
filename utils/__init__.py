@@ -2,8 +2,9 @@
 """
 AI Medico Bot Utilities
 
-Author : Himanshu Rajak
-"""
+"""Author : Jaspreet kaur
+project ": AI Medico bot
+
 
 from .loader import PDFLoader
 from .splitter import DocumentSplitter

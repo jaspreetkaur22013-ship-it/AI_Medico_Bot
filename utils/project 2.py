@@ -9,7 +9,7 @@ Supports
 1. FAISS
 2. ChromaDB
 
-Author : Himanshu Rajak
+Author : Jaspreet kaur
 Project : AI Medico Bot
 """
 

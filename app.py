@@ -17,7 +17,9 @@ Features
 • Questions for Doctor
 • Retrieved Context Viewer
 
-Author : Himanshu Rajak
+Author : Jaspreet kaur
+project ": AI Medico bot
+
 =========================================================
 """
 

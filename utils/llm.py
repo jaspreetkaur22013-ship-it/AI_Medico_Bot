@@ -9,7 +9,7 @@ Supports
 1. Google Gemini
 2. Ollama
 
-Author : Himanshu Rajak
+Author : Jaspreet kaur
 Project : AI Medico Bot
 """
 
