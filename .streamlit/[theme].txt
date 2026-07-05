@@ -1,0 +1,6 @@
+[theme]
+primarycolor = "#0f766e
+backgroundcolor="f8fafc
+secondarybackgrounndcolor=:#e2e8f0"
+textcolor="#1f2937"
+font="sans serif"

@@ -12,4 +12,4 @@ chromadb
 torch
 torchvision
 transformers
-langchain-ollama
+langchain-ollama    
