@@ -1,7 +1,7 @@
 
 """
-=========================================================
-AI Medico Bot
+========================================================
+MediaFssist AI
 ---------------------------------------------------------
 Intelligent Medical Report Assistant
 
@@ -18,7 +18,7 @@ Features
 • Retrieved Context Viewer
 
 Author : Jaspreet kaur
-project ": AI Medico bot
+project : MediAssist AI
 
 =========================================================
 """
@@ -97,7 +97,7 @@ st.markdown(
     padding:18px;
     border-radius:12px;
     border:1px solid #E0E0E0;
-    box-shadow:0px 2px 8px rgba(0,0,0,0.08);
+    box-shhadow:0px 2px 8px rgba(0,0,0,0.08);
 }
 
 /* Footer */
@@ -133,7 +133,14 @@ st.markdown(
 
 Intelligent Medical Report Assistant powered by
 
-<b>LangChain • Google Gemini • Ollama • FAISS • ChromaDB</b>
+<b><b>AI-powered Medical Report Analysis System</b>
+
+<br><br>
+
+* Intelligent document processing  
+* Context-aware information retrieval  
+* Automated report summarization  
+* Fast and accurate analysis</b>
 
 </div>
 """,
@@ -1081,7 +1088,7 @@ st.markdown(
 """
 <div style="text-align:center; color:gray;">
 
-<h3>🩺 AI Medico Bot</h3>
+<h3>🩺 MediAssist AI</h3>
 
 <p>
 Intelligent Medical Report Assistant using
@@ -1111,7 +1118,7 @@ Built using
 
 <p>
 
-Developed by <b>Himanshu Rajak</b>
+Developed by <b>Jaspreet kaur</b>
 
 </p>
 

@@ -2,8 +2,9 @@
 """
 AI Medico Bot Utilities
 
-"""Author : Jaspreet kaur
-project ": AI Medico bot
+Author : Jaspreet kaur
+project : AI Medico bot
+"""
 
 
 from .loader import PDFLoader
