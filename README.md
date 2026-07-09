@@ -1,4 +1,4 @@
-# AI Medico Bot
+# MediAssistAI
 
 AI-powered Medical Report Assistant using RAG.
 
