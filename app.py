@@ -56,7 +56,7 @@ load_dotenv()
 # =========================================================
 
 st.set_page_config(
-    page_title="AI Medico Bot",
+    page_title="MediAssistAI",
     page_icon="🩺",
     layout="wide",
     initial_sidebar_state="expanded"
