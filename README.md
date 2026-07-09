@@ -1,4 +1,5 @@
 # MediAssistAI
+https://mediassistai.streamlit.app/
 
 AI-powered Medical Report Assistant using RAG.
 
